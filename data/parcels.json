@@ -1,0 +1,408 @@
+[
+  {
+    "id": "TF001",
+    "titleNumber": "TF-YDE-2020-001",
+    "zone": "yaounde",
+    "neighborhood": "Bastos",
+    "area": 1500,
+    "coordinates": [
+      { "lat": 3.8667, "lng": 11.5174 },
+      { "lat": 3.8667, "lng": 11.5180 },
+      { "lat": 3.8672, "lng": 11.5180 },
+      { "lat": 3.8672, "lng": 11.5174 },
+      { "lat": 3.8667, "lng": 11.5174 }
+    ],
+    "status": "disponible",
+    "owner": "Jean Kamga",
+    "history": [
+      { "date": "2018-03-15", "event": "Acquisition initiale" },
+      { "date": "2020-07-10", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF002",
+    "titleNumber": "TF-YDE-2019-045",
+    "zone": "yaounde",
+    "neighborhood": "Bastos",
+    "area": 2200,
+    "coordinates": [
+      { "lat": 3.8672, "lng": 11.5174 },
+      { "lat": 3.8672, "lng": 11.5182 },
+      { "lat": 3.8678, "lng": 11.5182 },
+      { "lat": 3.8678, "lng": 11.5174 },
+      { "lat": 3.8672, "lng": 11.5174 }
+    ],
+    "status": "hypotheque",
+    "owner": "Marie Ngo Biyong",
+    "history": [
+      { "date": "2015-06-20", "event": "Acquisition initiale" },
+      { "date": "2019-08-15", "event": "Immatriculation" },
+      { "date": "2021-03-10", "event": "Hypothèque établie" }
+    ]
+  },
+  {
+    "id": "TF003",
+    "titleNumber": "TF-YDE-2021-089",
+    "zone": "yaounde",
+    "neighborhood": "Mfandena",
+    "area": 1800,
+    "coordinates": [
+      { "lat": 3.8580, "lng": 11.5090 },
+      { "lat": 3.8580, "lng": 11.5098 },
+      { "lat": 3.8586, "lng": 11.5098 },
+      { "lat": 3.8586, "lng": 11.5090 },
+      { "lat": 3.8580, "lng": 11.5090 }
+    ],
+    "status": "disponible",
+    "owner": "Paul Fouda",
+    "history": [
+      { "date": "2020-11-05", "event": "Acquisition initiale" },
+      { "date": "2021-02-18", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF004",
+    "titleNumber": "TF-YDE-2018-123",
+    "zone": "yaounde",
+    "neighborhood": "Mfandena",
+    "area": 950,
+    "coordinates": [
+      { "lat": 3.8586, "lng": 11.5090 },
+      { "lat": 3.8586, "lng": 11.5096 },
+      { "lat": 3.8590, "lng": 11.5096 },
+      { "lat": 3.8590, "lng": 11.5090 },
+      { "lat": 3.8586, "lng": 11.5090 }
+    ],
+    "status": "disponible",
+    "owner": "Sophie Eyoum",
+    "history": [
+      { "date": "2018-05-12", "event": "Acquisition initiale" },
+      { "date": "2018-09-20", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF005",
+    "titleNumber": "TF-YDE-2017-067",
+    "zone": "yaounde",
+    "neighborhood": "Essos",
+    "area": 1200,
+    "coordinates": [
+      { "lat": 3.8420, "lng": 11.5140 },
+      { "lat": 3.8420, "lng": 11.5148 },
+      { "lat": 3.8426, "lng": 11.5148 },
+      { "lat": 3.8426, "lng": 11.5140 },
+      { "lat": 3.8420, "lng": 11.5140 }
+    ],
+    "status": "litigieux",
+    "owner": "André Tchoumba",
+    "history": [
+      { "date": "2010-02-15", "event": "Acquisition initiale" },
+      { "date": "2017-04-10", "event": "Immatriculation" },
+      { "date": "2023-01-20", "event": "Litige déclaré" }
+    ]
+  },
+  {
+    "id": "TF006",
+    "titleNumber": "TF-YDE-2022-034",
+    "zone": "yaounde",
+    "neighborhood": "Essos",
+    "area": 1650,
+    "coordinates": [
+      { "lat": 3.8426, "lng": 11.5140 },
+      { "lat": 3.8426, "lng": 11.5149 },
+      { "lat": 3.8433, "lng": 11.5149 },
+      { "lat": 3.8433, "lng": 11.5140 },
+      { "lat": 3.8426, "lng": 11.5140 }
+    ],
+    "status": "disponible",
+    "owner": "SARL Immobilière du Centre",
+    "history": [
+      { "date": "2021-09-10", "event": "Acquisition initiale" },
+      { "date": "2022-01-25", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF007",
+    "titleNumber": "TF-YDE-2020-156",
+    "zone": "yaounde",
+    "neighborhood": "Ngoa-Ekelle",
+    "area": 2800,
+    "coordinates": [
+      { "lat": 3.8750, "lng": 11.5250 },
+      { "lat": 3.8750, "lng": 11.5262 },
+      { "lat": 3.8758, "lng": 11.5262 },
+      { "lat": 3.8758, "lng": 11.5250 },
+      { "lat": 3.8750, "lng": 11.5250 }
+    ],
+    "status": "disponible",
+    "owner": "Michel Nkolo",
+    "history": [
+      { "date": "2019-07-14", "event": "Acquisition initiale" },
+      { "date": "2020-05-22", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF008",
+    "titleNumber": "TF-DLA-2019-042",
+    "zone": "douala",
+    "neighborhood": "Bonapriso",
+    "area": 2500,
+    "coordinates": [
+      { "lat": 4.0589, "lng": 9.7132 },
+      { "lat": 4.0589, "lng": 9.7142 },
+      { "lat": 4.0595, "lng": 9.7142 },
+      { "lat": 4.0595, "lng": 9.7132 },
+      { "lat": 4.0589, "lng": 9.7132 }
+    ],
+    "status": "hypotheque",
+    "owner": "SA Foncier Littoral",
+    "history": [
+      { "date": "2015-01-20", "event": "Acquisition initiale" },
+      { "date": "2019-06-05", "event": "Hypothèque établie" }
+    ]
+  },
+  {
+    "id": "TF009",
+    "titleNumber": "TF-DLA-2021-078",
+    "zone": "douala",
+    "neighborhood": "Bonapriso",
+    "area": 1900,
+    "coordinates": [
+      { "lat": 4.0595, "lng": 9.7132 },
+      { "lat": 4.0595, "lng": 9.7141 },
+      { "lat": 4.0601, "lng": 9.7141 },
+      { "lat": 4.0601, "lng": 9.7132 },
+      { "lat": 4.0595, "lng": 9.7132 }
+    ],
+    "status": "disponible",
+    "owner": "Élise Mballa",
+    "history": [
+      { "date": "2020-08-30", "event": "Acquisition initiale" },
+      { "date": "2021-03-12", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF010",
+    "titleNumber": "TF-DLA-2018-234",
+    "zone": "douala",
+    "neighborhood": "Akwa",
+    "area": 3200,
+    "coordinates": [
+      { "lat": 4.0510, "lng": 9.7015 },
+      { "lat": 4.0510, "lng": 9.7028 },
+      { "lat": 4.0518, "lng": 9.7028 },
+      { "lat": 4.0518, "lng": 9.7015 },
+      { "lat": 4.0510, "lng": 9.7015 }
+    ],
+    "status": "disponible",
+    "owner": "Catherine Ebelle",
+    "history": [
+      { "date": "2017-11-08", "event": "Acquisition initiale" },
+      { "date": "2018-02-14", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF011",
+    "titleNumber": "TF-DLA-2020-145",
+    "zone": "douala",
+    "neighborhood": "Akwa",
+    "area": 1750,
+    "coordinates": [
+      { "lat": 4.0518, "lng": 9.7015 },
+      { "lat": 4.0518, "lng": 9.7024 },
+      { "lat": 4.0524, "lng": 9.7024 },
+      { "lat": 4.0524, "lng": 9.7015 },
+      { "lat": 4.0518, "lng": 9.7015 }
+    ],
+    "status": "hypotheque",
+    "owner": "Jean Kamga",
+    "history": [
+      { "date": "2018-04-22", "event": "Acquisition initiale" },
+      { "date": "2020-06-18", "event": "Immatriculation" },
+      { "date": "2022-09-05", "event": "Hypothèque établie" }
+    ]
+  },
+  {
+    "id": "TF012",
+    "titleNumber": "TF-DLA-2019-089",
+    "zone": "douala",
+    "neighborhood": "Bonanjo",
+    "area": 2100,
+    "coordinates": [
+      { "lat": 4.0480, "lng": 9.6980 },
+      { "lat": 4.0480, "lng": 9.6991 },
+      { "lat": 4.0487, "lng": 9.6991 },
+      { "lat": 4.0487, "lng": 9.6980 },
+      { "lat": 4.0480, "lng": 9.6980 }
+    ],
+    "status": "disponible",
+    "owner": "Entreprise Bâti Cameroun",
+    "history": [
+      { "date": "2018-12-03", "event": "Acquisition initiale" },
+      { "date": "2019-03-27", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF013",
+    "titleNumber": "TF-DLA-2022-012",
+    "zone": "douala",
+    "neighborhood": "Makepe",
+    "area": 1400,
+    "coordinates": [
+      { "lat": 4.0620, "lng": 9.7450 },
+      { "lat": 4.0620, "lng": 9.7460 },
+      { "lat": 4.0626, "lng": 9.7460 },
+      { "lat": 4.0626, "lng": 9.7450 },
+      { "lat": 4.0620, "lng": 9.7450 }
+    ],
+    "status": "disponible",
+    "owner": "Paul Fouda",
+    "history": [
+      { "date": "2021-10-15", "event": "Acquisition initiale" },
+      { "date": "2022-01-08", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF014",
+    "titleNumber": "TF-DLA-2017-201",
+    "zone": "douala",
+    "neighborhood": "Bépanda",
+    "area": 890,
+    "coordinates": [
+      { "lat": 4.0380, "lng": 9.7220 },
+      { "lat": 4.0380, "lng": 9.7228 },
+      { "lat": 4.0385, "lng": 9.7228 },
+      { "lat": 4.0385, "lng": 9.7220 },
+      { "lat": 4.0380, "lng": 9.7220 }
+    ],
+    "status": "litigieux",
+    "owner": "Marie Ngo Biyong",
+    "history": [
+      { "date": "2012-05-18", "event": "Acquisition initiale" },
+      { "date": "2017-08-30", "event": "Immatriculation" },
+      { "date": "2024-01-10", "event": "Litige déclaré" }
+    ]
+  },
+  {
+    "id": "TF015",
+    "titleNumber": "TF-KRB-2020-023",
+    "zone": "kribi",
+    "neighborhood": "Centre-ville",
+    "area": 1100,
+    "coordinates": [
+      { "lat": 2.9380, "lng": 9.9110 },
+      { "lat": 2.9380, "lng": 9.9120 },
+      { "lat": 2.9385, "lng": 9.9120 },
+      { "lat": 2.9385, "lng": 9.9110 },
+      { "lat": 2.9380, "lng": 9.9110 }
+    ],
+    "status": "disponible",
+    "owner": "Société Kribi Development",
+    "history": [
+      { "date": "2019-07-22", "event": "Acquisition initiale" },
+      { "date": "2020-01-15", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF016",
+    "titleNumber": "TF-KRB-2018-045",
+    "zone": "kribi",
+    "neighborhood": "Centre-ville",
+    "area": 1550,
+    "coordinates": [
+      { "lat": 2.9385, "lng": 9.9110 },
+      { "lat": 2.9385, "lng": 9.9121 },
+      { "lat": 2.9391, "lng": 9.9121 },
+      { "lat": 2.9391, "lng": 9.9110 },
+      { "lat": 2.9385, "lng": 9.9110 }
+    ],
+    "status": "hypotheque",
+    "owner": "André Tchoumba",
+    "history": [
+      { "date": "2016-03-10", "event": "Acquisition initiale" },
+      { "date": "2018-07-20", "event": "Immatriculation" },
+      { "date": "2020-11-12", "event": "Hypothèque établie" }
+    ]
+  },
+  {
+    "id": "TF017",
+    "titleNumber": "TF-KRB-2021-067",
+    "zone": "kribi",
+    "neighborhood": "Grand Batanga",
+    "area": 2400,
+    "coordinates": [
+      { "lat": 2.9250, "lng": 9.9050 },
+      { "lat": 2.9250, "lng": 9.9063 },
+      { "lat": 2.9258, "lng": 9.9063 },
+      { "lat": 2.9258, "lng": 9.9050 },
+      { "lat": 2.9250, "lng": 9.9050 }
+    ],
+    "status": "disponible",
+    "owner": "Sophie Eyoum",
+    "history": [
+      { "date": "2020-09-05", "event": "Acquisition initiale" },
+      { "date": "2021-02-18", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF018",
+    "titleNumber": "TF-KRB-2019-089",
+    "zone": "kribi",
+    "neighborhood": "Grand Batanga",
+    "area": 1850,
+    "coordinates": [
+      { "lat": 2.9258, "lng": 9.9050 },
+      { "lat": 2.9258, "lng": 9.9062 },
+      { "lat": 2.9265, "lng": 9.9062 },
+      { "lat": 2.9265, "lng": 9.9050 },
+      { "lat": 2.9258, "lng": 9.9050 }
+    ],
+    "status": "disponible",
+    "owner": "Michel Nkolo",
+    "history": [
+      { "date": "2018-11-20", "event": "Acquisition initiale" },
+      { "date": "2019-04-10", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF019",
+    "titleNumber": "TF-KRB-2022-034",
+    "zone": "kribi",
+    "neighborhood": "Eboundja",
+    "area": 3100,
+    "coordinates": [
+      { "lat": 2.9450, "lng": 9.9280 },
+      { "lat": 2.9450, "lng": 9.9295 },
+      { "lat": 2.9459, "lng": 9.9295 },
+      { "lat": 2.9459, "lng": 9.9280 },
+      { "lat": 2.9450, "lng": 9.9280 }
+    ],
+    "status": "disponible",
+    "owner": "Catherine Ebelle",
+    "history": [
+      { "date": "2021-08-12", "event": "Acquisition initiale" },
+      { "date": "2022-03-05", "event": "Immatriculation" }
+    ]
+  },
+  {
+    "id": "TF020",
+    "titleNumber": "TF-KRB-2017-078",
+    "zone": "kribi",
+    "neighborhood": "Londji",
+    "area": 980,
+    "coordinates": [
+      { "lat": 2.9520, "lng": 9.9180 },
+      { "lat": 2.9520, "lng": 9.9189 },
+      { "lat": 2.9526, "lng": 9.9189 },
+      { "lat": 2.9526, "lng": 9.9180 },
+      { "lat": 2.9520, "lng": 9.9180 }
+    ],
+    "status": "litigieux",
+    "owner": "Paul Fouda",
+    "history": [
+      { "date": "2010-08-12", "event": "Acquisition initiale" },
+      { "date": "2017-11-20", "event": "Immatriculation" },
+      { "date": "2022-11-03", "event": "Litige déclaré" }
+    ]
+  }
+]
