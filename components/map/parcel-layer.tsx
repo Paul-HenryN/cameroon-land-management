@@ -12,12 +12,14 @@ interface ParcelLayerProps {
   parcels: Parcel[];
   onParcelClick: (parcel: Parcel) => void;
   highlightedParcelId?: string;
+  searchHighlightedIds?: string[];
 }
 
 export default function ParcelLayer({ 
   parcels, 
   onParcelClick,
-  highlightedParcelId 
+  highlightedParcelId,
+  searchHighlightedIds = []
 }: ParcelLayerProps) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [zoom, setZoom] = useState(6);
@@ -34,6 +36,8 @@ export default function ParcelLayer({
       {parcels.map((parcel) => {
         const isHovered = hoveredId === parcel.id;
         const isHighlighted = highlightedParcelId === parcel.id;
+        const isSearchMatch = searchHighlightedIds.includes(parcel.id);
+        const isDimmed = searchHighlightedIds.length > 0 && !isSearchMatch && !isHighlighted;
         
         const eventHandlers = {
           mouseover: () => setHoveredId(parcel.id),
@@ -52,13 +56,13 @@ export default function ParcelLayer({
             <CircleMarker
               key={parcel.id}
               center={[center.lat, center.lng]}
-              radius={isHighlighted ? 12 : isHovered ? 10 : 8}
+              radius={isHighlighted ? 12 : isSearchMatch ? 10 : isHovered ? 10 : 8}
               pathOptions={{
                 fillColor: STATUS_COLORS[parcel.status],
-                fillOpacity: isHighlighted ? 1 : isHovered ? 0.9 : 0.8,
-                color: isHighlighted ? '#1e40af' : '#ffffff',
-                weight: isHighlighted ? 4 : isHovered ? 3 : 2,
-                opacity: 1,
+                fillOpacity: isDimmed ? 0.3 : isHighlighted ? 1 : isSearchMatch ? 0.95 : isHovered ? 0.9 : 0.8,
+                color: isHighlighted ? '#1e40af' : isSearchMatch ? '#f59e0b' : '#ffffff',
+                weight: isHighlighted ? 4 : isSearchMatch ? 3 : isHovered ? 3 : 2,
+                opacity: isDimmed ? 0.3 : 1,
               }}
               eventHandlers={eventHandlers}
             >
@@ -80,10 +84,10 @@ export default function ParcelLayer({
             positions={positions}
             pathOptions={{
               fillColor: STATUS_COLORS[parcel.status],
-              fillOpacity: isHighlighted ? 0.8 : isHovered ? 0.7 : 0.5,
-              color: isHighlighted ? '#1e40af' : STATUS_COLORS[parcel.status],
-              weight: isHighlighted ? 4 : isHovered ? 3 : 2,
-              opacity: 1,
+              fillOpacity: isDimmed ? 0.2 : isHighlighted ? 0.8 : isSearchMatch ? 0.75 : isHovered ? 0.7 : 0.5,
+              color: isHighlighted ? '#1e40af' : isSearchMatch ? '#f59e0b' : STATUS_COLORS[parcel.status],
+              weight: isHighlighted ? 4 : isSearchMatch ? 3 : isHovered ? 3 : 2,
+              opacity: isDimmed ? 0.3 : 1,
             }}
             eventHandlers={eventHandlers}
           >
