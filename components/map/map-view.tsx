@@ -5,7 +5,7 @@ import { MapContainer, TileLayer, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import ParcelLayer from './parcel-layer';
 import { MapLegend } from './map-legend';
-import ParcelInfoModal from '../parcel/parcel-info-modal';
+import ParcelInfoDrawer from '../parcel/parcel-info-drawer';
 import { Header } from '../layout/header';
 import { Parcel, ParcelZone } from '@/lib/types';
 import { ZONES, MAP_ZOOM } from '@/lib/constants';
@@ -137,8 +137,8 @@ export default function MapView() {
         {/* Map Legend */}
         <MapLegend />
 
-        {/* Parcel Info Modal */}
-        <ParcelInfoModal 
+        {/* Parcel Info Drawer */}
+        <ParcelInfoDrawer 
           parcel={selectedParcel} 
           onClose={() => setSelectedParcel(null)} 
         />

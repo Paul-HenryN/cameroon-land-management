@@ -110,6 +110,22 @@
   z-index: 10001 !important;
 }
 
+/* Ensure sheet (drawer) appears above map - use higher specificity */
+div[data-slot="sheet-overlay"],
+[data-radix-dialog-overlay][data-slot="sheet-overlay"] {
+  z-index: 10000 !important;
+}
+
+div[data-slot="sheet-content"],
+[data-radix-dialog-content][data-slot="sheet-content"] {
+  z-index: 10001 !important;
+}
+
+/* Additional specificity for sheet portal */
+[data-slot="sheet-portal"] {
+  z-index: 10000 !important;
+}
+
 /* Ensure all Radix UI portals (select, popover, tooltip, etc.) appear above map */
 [data-radix-popper-content-wrapper],
 [data-radix-portal] {
